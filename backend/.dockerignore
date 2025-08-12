@@ -1,0 +1,12 @@
+# flyctl launch added from .gitignore
+# secrets
+**/.env
+
+# Byte-compiled / optimized / DLL files
+**/__pycache__
+**/*.py[cod]
+
+# flyctl launch added from .pytest_cache/.gitignore
+# Created by pytest automatically.
+.pytest_cache/**/*
+fly.toml

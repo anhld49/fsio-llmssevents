@@ -1,0 +1,13 @@
+{
+  "editor.fontFamily": "Fira Code",
+  "editor.fontLigatures": true,
+  "workbench.colorTheme": "Atom One Dark",
+  "window.zoomLevel": 1,
+  "cSpell.words": [
+    "IPCC",
+    "langchain",
+    "openai",
+    "vectorstore",
+    "vectorstores"
+  ]
+}
